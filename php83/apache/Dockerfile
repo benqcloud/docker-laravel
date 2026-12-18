@@ -1,8 +1,8 @@
-FROM php:8.3.37-apache-trixie
+FROM php:8.3.38-apache-trixie
 
 LABEL maintainer="Richard Ting"
 
-ARG MONGODB_DRIVER_VERSION=1.21.13
+ARG MONGODB_DRIVER_VERSION=1.21.16
 
 ENV DEBIAN_FRONTEND=noninteractive
 

@@ -1,8 +1,8 @@
-FROM php:8.5.13-cli-trixie
+FROM php:8.5.14-cli-trixie
 
 LABEL maintainer="Richard Ting"
 
-ARG MONGODB_DRIVER_VERSION=2.5.7
+ARG MONGODB_DRIVER_VERSION=2.5.11
 ARG NODE_MAJOR=24
 
 ENV DEBIAN_FRONTEND=noninteractive
